@@ -1,5 +1,13 @@
 # @lti-tool/mysql
 
+## 2.0.4
+
+### Patch Changes
+
+- 5ec798a: Bump package lock for dependency updates
+- Updated dependencies [5ec798a]
+  - @lti-tool/core@1.3.4
+
 ## 2.0.3
 
 ### Patch Changes
