@@ -1,6 +1,6 @@
 {
   "name": "@lti-tool/core",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "LTI 1.3 implementation for Node.js",
   "keywords": [
     "lti",

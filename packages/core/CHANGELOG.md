@@ -1,5 +1,11 @@
 # @lti-tool/core
 
+## 1.3.4
+
+### Patch Changes
+
+- 5ec798a: Bump package lock for dependency updates
+
 ## 1.3.3
 
 ### Patch Changes
