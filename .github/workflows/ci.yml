@@ -107,7 +107,9 @@ jobs:
       matrix:
         include:
           - adapter: mysql
-            database-url: mysql://lti_user:lti_password@127.0.0.1:3306/lti_test
+            # mysql2 >= 3.26 refuses RSA public key retrieval over non-TLS by default;
+            # safe here since CI talks to a throwaway local service container.
+            database-url: mysql://lti_user:lti_password@127.0.0.1:3306/lti_test?allowPublicKeyRetrieval=true
           - adapter: postgresql
             database-url: postgresql://lti_user:lti_password@127.0.0.1:5432/lti_test
           - adapter: d1
